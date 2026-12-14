@@ -1,0 +1,29 @@
+body {
+  background-color: #f5f7fa;
+  margin: 0;
+}
+
+.nav-link {
+  border: none !important;
+  background: none !important;
+}
+
+.nav-link.active {
+  font-weight: 600;
+}
+
+.card {
+  border: none;
+  border-radius: 8px;
+}
+
+h2, h3 {
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .table td, .table th {
+    font-size: 0.85rem;
+    padding: 0.5rem;
+  }
+}
